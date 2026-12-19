@@ -10,6 +10,10 @@ Website and brand files for **ikram**: a digital loyalty stamp card that lives i
 | [`hero-nextjs/`](hero-nextjs/) | The hero section as a standalone **Next.js App Router** component, with the 3D phones (three.js), the stamp animation and props for the CTA links. See its [README](hero-nextjs/README.md). |
 | [`design-handoff/`](design-handoff/) | Brand handoff: logos (SVG/PNG), app icons, QR table tent, Apple Wallet mockup, OG image, brand sheet, UI kit, design tokens and brand guidelines. See its [README](design-handoff/README.md). |
 
+## Add it to another project
+
+Read **[INTEGRATION.md](INTEGRATION.md)** (Arabic, with a ready prompt for Antigravity). It shows how to add the site to a Next.js, React or static project without changing the design or animations.
+
 ## Run the website
 
 No build step. Open `website/index.html` in a browser, or serve the folder:
