@@ -1,0 +1,270 @@
+/*
+ * ikram Hero — isolated styles.
+ * Every rule is scoped under .ikh (the <section> of HeroSection), so nothing here
+ * touches html, body or the rest of your app. Colors live as tokens on .ikh.
+ * Fonts come from next/font through --ikh-font-ar / --ikh-font-la (set in HeroSection.tsx).
+ */
+
+.ikh {
+  /* brand tokens */
+  --ikh-p9: #2a0e1a;
+  --ikh-p8: #43162a;
+  --ikh-p: #571d35;
+  --ikh-p6: #722a47;
+  --ikh-g: #dc9851;
+  --ikh-g3: #ebb57b;
+  --ikh-g7: #7f4e22;
+  --ikh-c: #fff9ed;
+  --ikh-mut: rgba(255, 249, 237, 0.72);
+  --ikh-line: rgba(220, 152, 81, 0.22);
+  /* color behind the bottom fade (the color of the section that follows the hero) */
+  --ikh-after: var(--ikh-p9);
+  /* light position (pointer glow) */
+  --hx: 74%;
+  --hy: 46%;
+
+  color-scheme: dark;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+  color: var(--ikh-c);
+  font: 17px/1.65 var(--ikh-font-ar), Tajawal, system-ui, sans-serif;
+  padding-block: clamp(40px, 6vw, 80px) clamp(56px, 8vw, 112px);
+  padding-inline: max(5vw, 16px);
+  background:
+    radial-gradient(38% 46% at var(--hx) var(--hy), rgba(236, 170, 100, 0.22), transparent 70%),
+    radial-gradient(70% 85% at var(--hx) var(--hy), #5a1c37 0%, #3a1224 42%, #1a0710 100%);
+  background-color: #1a0710;
+}
+.ikh *,
+.ikh *::before,
+.ikh *::after {
+  box-sizing: border-box;
+}
+.ikh:dir(rtl),
+.ikh[dir='rtl'] {
+  --hx: 26%;
+}
+
+/* rings + soft grid behind the phones */
+.ikh::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.5;
+  background:
+    radial-gradient(circle at var(--hx) var(--hy), transparent 0 238px, rgba(220, 152, 81, 0.16) 239px 240px, transparent 241px 330px, rgba(220, 152, 81, 0.09) 331px 332px, transparent 333px 440px, rgba(220, 152, 81, 0.05) 441px 442px, transparent 443px),
+    repeating-linear-gradient(90deg, rgba(255, 249, 237, 0.025) 0 1px, transparent 1px 96px),
+    repeating-linear-gradient(0deg, rgba(255, 249, 237, 0.025) 0 1px, transparent 1px 96px);
+  -webkit-mask: radial-gradient(60% 70% at var(--hx) var(--hy), #000 30%, transparent 85%);
+  mask: radial-gradient(60% 70% at var(--hx) var(--hy), #000 30%, transparent 85%);
+}
+/* fade into the next section */
+.ikh::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 140px;
+  background: linear-gradient(transparent, var(--ikh-after));
+  pointer-events: none;
+}
+
+.ikh-wrap {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+.ikh-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: clamp(24px, 4vw, 56px);
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.ikh-title {
+  font-size: clamp(34px, 4.5vw, 58px);
+  line-height: 1.12;
+  margin: 0 0 20px;
+  font-weight: 700;
+  color: #fff;
+  font-family: var(--ikh-font-ar), sans-serif;
+}
+/* Latin languages use Montserrat 800 for the heading (as on the site for tr/en) */
+.ikh[data-script='latin'] .ikh-title {
+  font-family: var(--ikh-font-la), var(--ikh-font-ar), sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.ikh-lead {
+  color: var(--ikh-mut);
+  font-size: clamp(17px, 1.5vw, 19px);
+  max-width: 36em;
+  margin: 0;
+}
+
+/* buttons */
+.ikh-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+.ikh-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 0 26px;
+  border-radius: 14px;
+  font: 600 17px var(--ikh-font-ar), sans-serif;
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
+  transition: transform 0.15s, background 0.15s;
+}
+.ikh-btn:focus-visible {
+  outline: 3px solid var(--ikh-g);
+  outline-offset: 3px;
+}
+.ikh-btn--gold {
+  background: linear-gradient(135deg, #e8ae6c, var(--ikh-g) 55%, #c47f3a);
+  color: var(--ikh-p9);
+  box-shadow: 0 14px 34px -14px rgba(220, 152, 81, 0.7);
+}
+.ikh-btn--gold:hover {
+  transform: translateY(-2px);
+}
+.ikh-btn--ghost {
+  background: rgba(255, 249, 237, 0.06);
+  color: var(--ikh-c);
+  box-shadow: inset 0 0 0 1.5px rgba(255, 249, 237, 0.28);
+}
+.ikh-btn--ghost:hover {
+  background: rgba(255, 249, 237, 0.12);
+}
+
+/* chips */
+.ikh-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 26px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.ikh-chips li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--ikh-line);
+  border-radius: 99px;
+  padding: 7px 14px;
+  font-size: 14px;
+  color: var(--ikh-g3);
+}
+.ikh-chips li::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ikh-g);
+}
+.ikh-hint {
+  color: var(--ikh-mut);
+  font-size: 14px;
+  margin: 18px 0 0;
+}
+
+/* 3D stage */
+.ikh-stage {
+  position: relative;
+  height: clamp(440px, 48vw, 640px);
+}
+.ikh-stage canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+/* fallback when WebGL is not available */
+.ikh-fb {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  gap: 4%;
+  justify-content: center;
+  align-items: center;
+  perspective: 1200px;
+}
+.ikh .ikh-fb canvas {
+  position: static;
+  width: auto;
+  height: 92%;
+  border-radius: 34px;
+  border: 8px solid #111;
+  box-shadow: 0 50px 80px -30px rgba(0, 0, 0, 0.6);
+}
+
+/* ---------- light theme (theme="light") ---------- */
+.ikh--light {
+  color-scheme: light;
+  --ikh-mut: rgba(42, 14, 26, 0.74);
+  --ikh-line: rgba(220, 152, 81, 0.35);
+  --ikh-after: #fff9ed;
+  color: var(--ikh-p9);
+  background:
+    radial-gradient(38% 46% at var(--hx) var(--hy), rgba(236, 170, 100, 0.3), transparent 70%),
+    radial-gradient(70% 85% at var(--hx) var(--hy), #ffffff 0%, #fbefe6 45%, #f3e2d6 100%);
+  background-color: #f3e2d6;
+}
+.ikh--light .ikh-title {
+  color: var(--ikh-p);
+}
+.ikh--light .ikh-lead,
+.ikh--light .ikh-hint {
+  color: var(--ikh-mut);
+}
+.ikh--light .ikh-chips li {
+  color: #94561f;
+  background: rgba(220, 152, 81, 0.14);
+  box-shadow: inset 0 0 0 1px rgba(220, 152, 81, 0.75);
+}
+.ikh--light .ikh-btn--ghost {
+  color: var(--ikh-p);
+  background: #fff;
+  box-shadow: inset 0 0 0 1.5px rgba(220, 152, 81, 0.75);
+}
+.ikh--light .ikh-btn--ghost:hover {
+  background: #fbebd9;
+}
+
+/* ---------- responsive ---------- */
+@media (max-width: 860px) {
+  .ikh,
+  .ikh:dir(rtl),
+  .ikh[dir='rtl'] {
+    --hx: 50%;
+    --hy: 24%;
+  }
+  .ikh::before {
+    opacity: 0.35;
+  }
+  .ikh-grid {
+    grid-template-columns: 1fr;
+  }
+  .ikh-stage {
+    height: 460px;
+    order: -1;
+    margin-bottom: -20px;
+  }
+}
+/* phones (375px): text first, then the phones — same reading order as desktop */
+@media (max-width: 560px) {
+  .ikh-stage {
+    order: 0;
+  }
+}

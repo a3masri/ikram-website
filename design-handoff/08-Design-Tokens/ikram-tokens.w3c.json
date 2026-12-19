@@ -1,0 +1,390 @@
+{
+  "color": {
+    "brand": {
+      "plum": {
+        "$value": "#571D35",
+        "$type": "color",
+        "$description": "الشعار، الأزرار الأساسية، الخلفيات الرئيسية | Logo, ana butonlar, ana zeminler"
+      },
+      "gold": {
+        "$value": "#DC9851",
+        "$type": "color",
+        "$description": "النجمة، الأختام، اللمسات فقط | Yıldız, damgalar, yalnızca dokunuşlar"
+      },
+      "cream": {
+        "$value": "#FFF9ED",
+        "$type": "color",
+        "$description": "خلفية الصفحات الفاتحة | Açık sayfa zemini"
+      },
+      "ink": {
+        "$value": "#2A0E1A",
+        "$type": "color",
+        "$description": "النصوص الأساسية | Ana metinler"
+      },
+      "white": {
+        "$value": "#FFFFFF",
+        "$type": "color",
+        "$description": "البطاقات والأسطح | Kartlar ve yüzeyler"
+      }
+    },
+    "plum": {
+      "50": {
+        "$value": "#FBF3F6",
+        "$type": "color",
+        "$description": "خلفيات خفيفة، hover للعناصر الثانوية | hafif zeminler, ikincil öğelerde hover"
+      },
+      "100": {
+        "$value": "#F5E4EA",
+        "$type": "color",
+        "$description": "خلفيات خفيفة، hover للعناصر الثانوية | hafif zeminler, ikincil öğelerde hover"
+      },
+      "200": {
+        "$value": "#E9C6D2",
+        "$type": "color",
+        "$description": "درجة مساندة | destek tonu"
+      },
+      "300": {
+        "$value": "#D49CB0",
+        "$type": "color",
+        "$description": "درجة مساندة | destek tonu"
+      },
+      "400": {
+        "$value": "#B56A86",
+        "$type": "color",
+        "$description": "درجة مساندة | destek tonu"
+      },
+      "500": {
+        "$value": "#8E3F5D",
+        "$type": "color",
+        "$description": "درجة مساندة | destek tonu"
+      },
+      "600": {
+        "$value": "#722A47",
+        "$type": "color",
+        "$description": "درجة مساندة | destek tonu"
+      },
+      "700": {
+        "$value": "#571D35",
+        "$type": "color",
+        "$description": "= plum الأساسي | = ana plum"
+      },
+      "800": {
+        "$value": "#43162A",
+        "$type": "color",
+        "$description": "hover للزر الأساسي | ana buton hover"
+      },
+      "900": {
+        "$value": "#2A0E1A",
+        "$type": "color",
+        "$description": "pressed / النص | pressed / metin"
+      }
+    },
+    "gold": {
+      "50": {
+        "$value": "#FDF6EE",
+        "$type": "color",
+        "$description": "درجة مساندة | destek tonu"
+      },
+      "100": {
+        "$value": "#FAE9D4",
+        "$type": "color",
+        "$description": "درجة مساندة | destek tonu"
+      },
+      "200": {
+        "$value": "#F3D0A8",
+        "$type": "color",
+        "$description": "درجة مساندة | destek tonu"
+      },
+      "300": {
+        "$value": "#EBB57B",
+        "$type": "color",
+        "$description": "درجة مساندة | destek tonu"
+      },
+      "400": {
+        "$value": "#DC9851",
+        "$type": "color",
+        "$description": "= gold الأساسي | = ana gold"
+      },
+      "500": {
+        "$value": "#C47F3A",
+        "$type": "color",
+        "$description": "hover للزر الذهبي | altın buton hover"
+      },
+      "600": {
+        "$value": "#A3652B",
+        "$type": "color",
+        "$description": "درجة مساندة | destek tonu"
+      },
+      "700": {
+        "$value": "#7F4E22",
+        "$type": "color",
+        "$description": "نص ذهبي على الفاتح | açık zeminde altın metin"
+      },
+      "800": {
+        "$value": "#5C3919",
+        "$type": "color",
+        "$description": "درجة مساندة | destek tonu"
+      }
+    },
+    "semantic": {
+      "bg": {
+        "$value": "#FFF9ED",
+        "$type": "color",
+        "$description": "خلفية التطبيق | Uygulama zemini"
+      },
+      "surface": {
+        "$value": "#FFFFFF",
+        "$type": "color",
+        "$description": "البطاقات والحقول | Kartlar ve alanlar"
+      },
+      "text": {
+        "$value": "#2A0E1A",
+        "$type": "color",
+        "$description": "النص الأساسي | Ana metin"
+      },
+      "text-muted": {
+        "$value": "#6B5560",
+        "$type": "color",
+        "$description": "النص الثانوي والتسميات | İkincil metin ve etiketler"
+      },
+      "border": {
+        "$value": "#EADFD9",
+        "$type": "color",
+        "$description": "حدود الحقول والفواصل | Alan kenarlıkları ve ayırıcılar"
+      },
+      "primary": {
+        "$value": "#571D35",
+        "$type": "color",
+        "$description": "الإجراء الأساسي | Ana eylem"
+      },
+      "primary-hover": {
+        "$value": "#43162A",
+        "$type": "color",
+        "$description": "تمرير فوق الأساسي | Ana üzerinde hover"
+      },
+      "primary-pressed": {
+        "$value": "#2A0E1A",
+        "$type": "color",
+        "$description": "ضغط الأساسي | Ana basılı"
+      },
+      "on-primary": {
+        "$value": "#FFF9ED",
+        "$type": "color",
+        "$description": "النص فوق الأساسي | Ana üzerindeki metin"
+      },
+      "accent": {
+        "$value": "#DC9851",
+        "$type": "color",
+        "$description": "إجراء المكافأة | Ödül eylemi"
+      },
+      "on-accent": {
+        "$value": "#571D35",
+        "$type": "color",
+        "$description": "النص فوق الذهبي | Altın üzerindeki metin"
+      },
+      "focus": {
+        "$value": "#DC9851",
+        "$type": "color",
+        "$description": "إطار التركيز للوحة المفاتيح | Klavye odak çerçevesi"
+      },
+      "disabled-bg": {
+        "$value": "#EFE7E2",
+        "$type": "color",
+        "$description": "خلفية العنصر المعطّل | Devre dışı öğe zemini"
+      },
+      "disabled-text": {
+        "$value": "#A8979F",
+        "$type": "color",
+        "$description": "نص العنصر المعطّل | Devre dışı öğe metni"
+      },
+      "success": {
+        "$value": "#2E7D5B",
+        "$type": "color",
+        "$description": "نجاح: تمت إضافة ختم | Başarılı: damga eklendi"
+      },
+      "success-bg": {
+        "$value": "#E6F2EC",
+        "$type": "color",
+        "$description": "خلفية رسالة النجاح | Başarı mesajı zemini"
+      },
+      "error": {
+        "$value": "#C2412D",
+        "$type": "color",
+        "$description": "خطأ في حقل أو عملية | Alan veya işlem hatası"
+      },
+      "error-bg": {
+        "$value": "#FBE9E5",
+        "$type": "color",
+        "$description": "خلفية رسالة الخطأ | Hata mesajı zemini"
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "ui": {
+        "$value": "'Readex Pro', 'Tajawal', system-ui, sans-serif",
+        "$type": "fontFamily",
+        "$description": "كل نصوص الواجهة (عربي وتركي) | Tüm arayüz metinleri (Türkçe ve Arapça)"
+      },
+      "latin-display": {
+        "$value": "'Montserrat', 'Readex Pro', system-ui, sans-serif",
+        "$type": "fontFamily",
+        "$description": "عناوين لاتينية وأرقام كبيرة | Büyük başlıklar ve rakamlar"
+      }
+    },
+    "size": {
+      "display": {
+        "$value": "48px",
+        "$type": "dimension",
+        "$description": "عنوان الصفحة الرئيسية | Ana sayfa başlığı"
+      },
+      "h1": {
+        "$value": "36px",
+        "$type": "dimension",
+        "$description": "عنوان صفحة | Sayfa başlığı"
+      },
+      "h2": {
+        "$value": "28px",
+        "$type": "dimension",
+        "$description": "عنوان قسم | Bölüm başlığı"
+      },
+      "h3": {
+        "$value": "22px",
+        "$type": "dimension",
+        "$description": "عنوان بطاقة | Kart başlığı"
+      },
+      "body": {
+        "$value": "16px",
+        "$type": "dimension",
+        "$description": "النص الأساسي | Ana metin"
+      },
+      "small": {
+        "$value": "13px",
+        "$type": "dimension",
+        "$description": "تسميات وملاحظات | Etiketler ve notlar"
+      }
+    },
+    "weight": {
+      "regular": {
+        "$value": "400",
+        "$type": "fontWeight",
+        "$description": "النص | النص"
+      },
+      "medium": {
+        "$value": "500",
+        "$type": "fontWeight",
+        "$description": "الأزرار والتسميات | Butonlar ve etiketler"
+      },
+      "bold": {
+        "$value": "700",
+        "$type": "fontWeight",
+        "$description": "العناوين | العناوين"
+      }
+    }
+  },
+  "space": {
+    "1": {
+      "$value": "4px",
+      "$type": "dimension",
+      "$description": "المسافات والهوامش | Boşluklar ve kenar payları"
+    },
+    "2": {
+      "$value": "8px",
+      "$type": "dimension",
+      "$description": "المسافات والهوامش | Boşluklar ve kenar payları"
+    },
+    "3": {
+      "$value": "12px",
+      "$type": "dimension",
+      "$description": "المسافات والهوامش | Boşluklar ve kenar payları"
+    },
+    "4": {
+      "$value": "16px",
+      "$type": "dimension",
+      "$description": "المسافات والهوامش | Boşluklar ve kenar payları"
+    },
+    "5": {
+      "$value": "24px",
+      "$type": "dimension",
+      "$description": "المسافات والهوامش | Boşluklar ve kenar payları"
+    },
+    "6": {
+      "$value": "32px",
+      "$type": "dimension",
+      "$description": "المسافات والهوامش | Boşluklar ve kenar payları"
+    },
+    "7": {
+      "$value": "48px",
+      "$type": "dimension",
+      "$description": "المسافات والهوامش | Boşluklar ve kenar payları"
+    },
+    "8": {
+      "$value": "64px",
+      "$type": "dimension",
+      "$description": "المسافات والهوامش | Boşluklar ve kenar payları"
+    }
+  },
+  "radius": {
+    "sm": {
+      "$value": "8px",
+      "$type": "dimension",
+      "$description": "الشارات والحقول الصغيرة | Rozetler ve küçük alanlar"
+    },
+    "md": {
+      "$value": "12px",
+      "$type": "dimension",
+      "$description": "الأزرار والحقول | Butonlar ve alanlar"
+    },
+    "lg": {
+      "$value": "16px",
+      "$type": "dimension",
+      "$description": "البطاقات | البطاقات"
+    },
+    "xl": {
+      "$value": "24px",
+      "$type": "dimension",
+      "$description": "النوافذ المنبثقة | Açılır pencereler"
+    },
+    "pill": {
+      "$value": "999px",
+      "$type": "dimension",
+      "$description": "الشارات الدائرية | Yuvarlak rozetler"
+    }
+  },
+  "shadow": {
+    "card": {
+      "$value": "0 12px 30px -14px rgba(42,14,26,.35)",
+      "$type": "shadow",
+      "$description": "البطاقات | البطاقات"
+    },
+    "pop": {
+      "$value": "0 24px 50px -20px rgba(42,14,26,.45)",
+      "$type": "shadow",
+      "$description": "القوائم والإشعارات | Menüler ve bildirimler"
+    }
+  },
+  "size": {
+    "control-height": {
+      "$value": "44px",
+      "$type": "dimension",
+      "$description": "أقل ارتفاع لأي زر أو حقل | Buton veya alan için en az yükseklik"
+    },
+    "control-height-lg": {
+      "$value": "56px",
+      "$type": "dimension",
+      "$description": "أزرار الكاشير الكبيرة | Büyük kasa butonları"
+    }
+  },
+  "motion": {
+    "fast": {
+      "$value": "120ms",
+      "$type": "duration",
+      "$description": "hover و press | hover ve press"
+    },
+    "base": {
+      "$value": "220ms",
+      "$type": "duration",
+      "$description": "ظهور الرسائل | Mesajların görünmesi"
+    }
+  }
+}

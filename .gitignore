@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+*.zip
+*.bak*.html
+.DS_Store
+Thumbs.db
+.env*

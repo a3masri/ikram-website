@@ -1,0 +1,100 @@
+/* ikram UI kit v2.0 — requires ikram-tokens.css */
+.ik{font-family:var(--font-ui);color:var(--color-text)}
+.ik *{box-sizing:border-box}
+/* Button */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:var(--size-control-height);padding:0 20px;border:0;border-radius:var(--radius-md);font:500 16px/1 var(--font-ui);cursor:pointer;transition:background var(--motion-fast),box-shadow var(--motion-fast),transform var(--motion-fast);text-decoration:none;white-space:nowrap}
+.btn svg{width:18px;height:18px}
+.btn:focus-visible,.btn.is-focus{outline:3px solid var(--color-focus);outline-offset:2px}
+.btn:active,.btn.is-pressed{transform:translateY(1px)}
+.btn-primary{background:var(--color-primary);color:var(--color-on-primary)}
+.btn-primary:hover,.btn-primary.is-hover{background:var(--color-primary-hover)}
+.btn-primary:active,.btn-primary.is-pressed{background:var(--color-primary-pressed)}
+.btn-secondary{background:transparent;color:var(--color-primary);box-shadow:inset 0 0 0 2px var(--color-primary)}
+.btn-secondary:hover,.btn-secondary.is-hover{background:var(--plum-50)}
+.btn-secondary:active,.btn-secondary.is-pressed{background:var(--plum-100)}
+.btn-accent{background:var(--color-accent);color:var(--color-on-accent)}
+.btn-accent:hover,.btn-accent.is-hover{background:var(--gold-500)}
+.btn-accent:active,.btn-accent.is-pressed{background:var(--gold-600);color:#fff}
+.btn-ghost{background:transparent;color:var(--color-primary)}
+.btn-ghost:hover,.btn-ghost.is-hover{background:var(--plum-50)}
+.btn-ghost:active,.btn-ghost.is-pressed{background:var(--plum-100)}
+.btn-danger{background:var(--color-error);color:#fff}
+.btn-danger:hover,.btn-danger.is-hover{background:#A6341F}
+.btn:disabled,.btn.is-disabled{background:var(--color-disabled-bg);color:var(--color-disabled-text);box-shadow:none;cursor:not-allowed;transform:none}
+.btn.is-loading{pointer-events:none}
+.btn .spin{width:18px;height:18px;border-radius:50%;border:2.5px solid currentColor;border-inline-end-color:transparent;animation:ik-spin .8s linear infinite}
+.btn-lg{min-height:var(--size-control-height-lg);font-size:18px;padding:0 28px;border-radius:var(--radius-lg)}
+.btn-sm{min-height:36px;font-size:14px;padding:0 14px;border-radius:var(--radius-sm)}
+.btn-icon{width:var(--size-control-height);padding:0}
+@keyframes ik-spin{to{transform:rotate(360deg)}}
+/* Field */
+.field{display:grid;gap:6px}
+.field label{font-size:14px;font-weight:500}
+.input{width:100%;min-height:var(--size-control-height);padding:0 14px;border-radius:var(--radius-md);border:1.5px solid var(--color-border);background:var(--color-surface);font:16px var(--font-ui);color:var(--color-text);transition:border-color var(--motion-fast),box-shadow var(--motion-fast)}
+.input::placeholder{color:var(--color-disabled-text)}
+.input:hover,.input.is-hover{border-color:var(--plum-300)}
+.input:focus,.input.is-focus{outline:0;border-color:var(--color-primary);box-shadow:0 0 0 4px rgba(220,152,81,.35)}
+.field.is-error .input{border-color:var(--color-error);box-shadow:0 0 0 4px rgba(194,65,45,.12)}
+.field .hint{font-size:13px;color:var(--color-text-muted)}
+.field.is-error .hint{color:var(--color-error)}
+.input:disabled,.input.is-disabled{background:var(--color-disabled-bg);color:var(--color-disabled-text);border-color:transparent}
+.phone{display:flex;gap:8px}.phone .cc{flex:0 0 92px;direction:ltr;text-align:center}.phone .input:last-child{direction:ltr;text-align:right}
+/* Choice */
+.check{display:inline-flex;align-items:center;gap:10px;font-size:15px;cursor:pointer;min-height:44px}
+.box{width:22px;height:22px;border-radius:6px;border:2px solid var(--plum-300);background:#fff;display:grid;place-items:center;flex:none}
+.check.on .box{background:var(--color-primary);border-color:var(--color-primary)}
+.check.on .box::after{content:"";width:10px;height:6px;border:2.5px solid var(--color-cream,#FFF9ED);border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+.radio .box{border-radius:50%}.radio.on .box::after{width:10px;height:10px;border:0;border-radius:50%;background:var(--ikram-cream);transform:none}
+.check.dis{opacity:.45;cursor:not-allowed}
+.toggle{width:48px;height:28px;border-radius:99px;background:var(--plum-200);position:relative;flex:none;transition:background var(--motion-fast)}
+.toggle::after{content:"";position:absolute;top:3px;inset-inline-start:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2);transition:inset-inline-start var(--motion-fast)}
+.check.on .toggle{background:var(--color-primary)}.check.on .toggle::after{inset-inline-start:23px}
+/* Segmented */
+.seg{display:inline-flex;padding:4px;border-radius:var(--radius-md);background:var(--plum-50);gap:4px}
+.seg button{border:0;background:transparent;min-height:38px;padding:0 18px;border-radius:9px;font:500 15px var(--font-ui);color:var(--color-text-muted);cursor:pointer}
+.seg button.on{background:#fff;color:var(--color-primary);box-shadow:0 1px 3px rgba(42,14,26,.15)}
+/* Badge */
+.badge{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:var(--radius-pill);font-size:13px;font-weight:500}
+.badge::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.b-ok{background:var(--color-success-bg);color:var(--color-success)}
+.b-wait{background:var(--gold-100);color:var(--gold-700)}
+.b-off{background:var(--color-disabled-bg);color:#7B6A72}
+.b-err{background:var(--color-error-bg);color:var(--color-error)}
+.b-reward{background:var(--color-accent);color:var(--color-on-accent)}.b-reward::before{display:none}
+/* Stamp */
+/* the ik mark in a white disc with a gold ring (assets/ikram-stamp-ik.png = crop of the client's logo) */
+.stamp{width:52px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;position:relative;box-sizing:border-box;border:2.5px solid var(--color-accent)}
+.stamp.filled,.stamp.new,.stamp.used{background:#fff url(assets/ikram-stamp-ik.png) 52% 50%/56% no-repeat}
+.stamp.empty{background:transparent}
+.stamp.new{box-shadow:0 0 0 5px rgba(220,152,81,.3),0 0 0 10px rgba(220,152,81,.12)}
+.stamp.reward{border-style:dashed;background:var(--gold-50);color:var(--gold-700);font-size:12px;font-weight:700}
+.stamp.used{opacity:.4}
+/* Alert / toast */
+.alert{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:var(--radius-lg);font-size:15px}
+.alert b{display:block}
+.alert .ic{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:14px;flex:none}
+.a-ok{background:var(--color-success-bg)}.a-ok .ic{background:var(--color-success)}
+.a-err{background:var(--color-error-bg)}.a-err .ic{background:var(--color-error)}
+.a-info{background:var(--plum-50)}.a-info .ic{background:var(--color-primary)}
+.toast{display:flex;align-items:center;gap:14px;padding:12px 12px 12px 18px;padding-inline-start:18px;border-radius:var(--radius-lg);background:var(--ikram-ink);color:var(--ikram-cream);box-shadow:var(--shadow-pop);font-size:15px}
+.toast .btn{min-height:36px;background:rgba(255,249,237,.12);color:var(--color-accent)}
+/* Card / stat */
+.card{background:var(--color-surface);border-radius:var(--radius-lg);padding:20px;box-shadow:var(--shadow-card)}
+.stat small{display:block;color:var(--color-text-muted);font-size:13px}
+.stat strong{display:block;font:700 34px/1.2 var(--font-latin-display);color:var(--color-primary);margin:4px 0}
+.delta{font-size:13px;font-weight:500;color:var(--color-success)}
+/* List row */
+.row{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:var(--radius-md)}
+.row:hover,.row.is-hover{background:var(--plum-50)}
+.row.is-selected{background:var(--plum-100)}
+.av{width:40px;height:40px;border-radius:50%;background:var(--plum-100);color:var(--color-primary);display:grid;place-items:center;font-weight:700;flex:none}
+.row .grow{flex:1}.row .grow small{display:block;color:var(--color-text-muted);font-size:13px}
+/* Nav */
+.nav a{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 14px;border-radius:var(--radius-md);color:var(--color-text-muted);text-decoration:none;font-weight:500}
+.nav a svg{width:20px;height:20px}
+.nav a:hover,.nav a.is-hover{background:var(--plum-50);color:var(--color-primary)}
+.nav a.on{background:var(--color-primary);color:var(--color-on-primary)}
+/* Skeleton */
+.sk{background:linear-gradient(90deg,var(--plum-50),var(--plum-100),var(--plum-50));background-size:200% 100%;border-radius:8px;animation:ik-sh 1.4s infinite}
+@keyframes ik-sh{to{background-position:-200% 0}}
+@media (prefers-reduced-motion:reduce){.ik *{animation:none!important;transition:none!important}}
